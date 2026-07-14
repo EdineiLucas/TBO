@@ -1,0 +1,25 @@
+All this while AI use is growing. Stack Overflow’s 2025 developer survey found 84% of developers are using or planning to use AI tools. And brand new data from the Pragmatic Summit — a gathering of 500 top engineers — puts it even higher. 93% of devs are now using AI tools, saving an average of four hours a week. AI-authored code jumped from 22% in Q3 2025 to 27% by February 2026. That’s a massive shift in just one quarter. AI can create entire applications from spec to testing to deployment.
+
+So if you’re watching this thinking, “Why would I spend years learning something AI can already do?,” that’s a fair reaction.
+
+But the data tell a more complicated story than the headlines suggest.
+
+Because here’s what those scary numbers leave out.
+
+“Computer programmer” roles are dying, but “software developer” roles are down 0.3%. That’s basically flat. And the Bureau of Labor Statistics actually projects 15% growth for software developers 2034. That’s five times faster than the average for all occupations.
+
+So what’s the difference between those two categories?
+
+“Programmer” was historically about translating specs into syntax. They would take requirements and convert them into working code. That’s the part AI is good at — and honestly, it was heading toward automation long before ChatGPT. AI just accelerated it.
+
+“Developer” and “engineer” roles involve design decisions, reliability, trade-off analysis, cross-functional communication, and incident response. All of the things that require judgment.
+
+The work that’s disappearing was always going to disappear. The work that’s staying requires a human brain (for now at least, which we’ll get to).
+
+And here’s something else: while overall tech hiring is down, AI-related demand is moving in the opposite direction. Axios reported that mentions of AI skills in job postings rose 16% in just three months, even as overall tech hiring was down 27%. What we’re seeing is more of a market shift than anything else.
+
+Now, remember that stat about 84% of developers using AI? There’s a follow-up that’s really important.
+
+Stack Overflow found that 46% of developers actively distrust AI-generated code, up from 31% the year before. Only 3% say they “highly trust” it. Two-thirds of developers say AI gives answers that are “almost right, but not quite” — which makes debugging more time-consuming, not less. It’s creating code that looks correct, but isn’t.
+
+I’m one of the 84% of developers using AI, but I’m also part of the 46% who actively distrust AI-generated code.

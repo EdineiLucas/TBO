@@ -1,0 +1,44 @@
+Cinema = Classe que contem todos os atributos dos atributos e métodos para manipular a classe Cinema
+
+Filme = Classe que contém todos os atributos e métodos para manipular a classe Filmes
+
+indicetipo  = Classe que é uma tabela hash para organização para auxilio de busca por tipo contém apenas um atributo um vetor de lista de ponteiro para filmes (vector<List<Filme*>>) / Possui métodos de calcular hash inserir filme ou buscar por hash ou por lista / É tratada como uma variável única no main
+
+indicegenero = Classe para hash gos gêneros basicamente uma copia do indicetipo
+
+listaordenadacinema = Classe para criação das listas auxiliares de busca / Feitas para gerar sublistas ordenada por algum critério específico para calsse cinema / Aqui onde acontece a ordenação
+
+listaordenadafilmes = Classe para criação das listas auxiliares de busca / Feitas para gerar sublistas ordenada por algum critério específico para calsse Filme / Aqui onde acontece a ordenação
+
+---------------------------
+VARÁVEIS
+Filmes (vetor de filmes lidos)
+Cinemas (vetor de cinemas lidos)
+listaFilmesTipo (Table hash dos tipos) (TIPO: indicetipo)
+listaFilmesGenero (Table hash dos gêneros) (TIPO: indicegenero)
+filmesOrdenadosDuracao (vetor de <filme*> ordenado por duração)
+filmesOrdenadosAno (vetor de <Filme*> ordenado por ano)
+cinemasOrdenadosPorPreco (vetor de <Cinema*> ordenado por preço)
+listaBuscaDistancia (Vetor de Struct com 2 atributos Distancia e <Cinema*> tem função de merge própria e serve para busca de cinemas por distancia)
+
+---------------------------
+SISTEMA DE MENU
+Exibir_menu_principal  -  Primeira mensagem do menu
+Funções de busca do menu servem para imprimir um texto curto e chamar a função de busca do arquivo de busca
+
+----------------------------
+FUNÇÕES AUXILIARES
+lerLinha  -  É usada para input de Múltiplos filtros
+lerInteiro - Utilizado para input de opções, para "navegar" pelo sistema.
+lerDouble  -  
+lerMultiplasOpções  -  Utilizado para quebrar os imputs de string de vários tipos ou gêneros em um vetor de string desses tipos (possui um lambda trimm para ajudar na separação)
+
+------------------------ Busca ---------------------
+Estruturação (criação de estruturas para busca (parâmetros))
+ --  funções auxiliares  -- 
+Ordenar filmes (ordena os filmes por ID para buscas mais rápidas)
+Interseção e união
+Busca de indices por busca binária (O(logn)
+complexidade O(n+m)
+
+
